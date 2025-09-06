@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+setup.py
+Signal_ICT_VineeshaMadnani_92400133034/__init__.py
+Signal_ICT_VineeshaMadnani_92400133034/operations.py
+Signal_ICT_VineeshaMadnani_92400133034/trigonometric_signals.py
+Signal_ICT_VineeshaMadnani_92400133034/unitary_signals.py
+Signal_ICT_VineeshaMadnani_92400133034.egg-info/PKG-INFO
+Signal_ICT_VineeshaMadnani_92400133034.egg-info/SOURCES.txt
+Signal_ICT_VineeshaMadnani_92400133034.egg-info/dependency_links.txt
+Signal_ICT_VineeshaMadnani_92400133034.egg-info/top_level.txt
+signal_ict_vineeshamadnani_92400133034.egg-info/PKG-INFO
+signal_ict_vineeshamadnani_92400133034.egg-info/SOURCES.txt
+signal_ict_vineeshamadnani_92400133034.egg-info/dependency_links.txt
+signal_ict_vineeshamadnani_92400133034.egg-info/top_level.txt

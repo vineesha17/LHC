@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: Signal_ICT_VineeshaMadnani_92400133034
+Version: 0.1.1
+Summary: A sample Python package for ICT signal processing
+Author: Vineesha Madnani
+Author-email: vineesha.madnani126658@marwadiuniversity.ac.in
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Description-Content-Type: text/markdown
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description-content-type
+Dynamic: summary
